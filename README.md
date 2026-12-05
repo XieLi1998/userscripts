@@ -1,15 +1,21 @@
-# B 站宽屏与倍速快捷键
+# 油猴脚本合集
 
-适用于 B 站视频页和番剧播放页的 Tampermonkey（油猴）脚本。
+适用于 Tampermonkey（油猴）的浏览器脚本。
+
+## 脚本目录
+
+| 脚本 | 功能 | 安装 |
+| --- | --- | --- |
+| [B 站宽屏与倍速快捷键](./bilibili-player-hotkeys.user.js) | 在 B 站视频页和番剧播放页切换宽屏、居中播放器并调节倍速。 | [安装脚本](https://raw.githubusercontent.com/XieLi1998/userscripts/main/bilibili-player-hotkeys.user.js) |
 
 ## 安装
 
 1. 在浏览器中安装并启用 Tampermonkey。
-2. 打开仓库中的 [脚本文件](./bilibili-player-hotkeys.user.js)，点击 GitHub 的 **Raw** 按钮。若 Tampermonkey 显示安装页面，确认安装即可。
+2. 点击目录中对应的安装链接，在 Tampermonkey 中确认安装。
 3. 如果浏览器直接显示脚本源码，在 Tampermonkey 中新建脚本，将源码完整粘贴进去并保存。
-4. 刷新 B 站视频页。
+4. 刷新脚本对应的网页。
 
-## 快捷键
+## B 站宽屏与倍速快捷键
 
 | 按键 | 功能 |
 | --- | --- |
