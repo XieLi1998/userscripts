@@ -30,6 +30,10 @@
 
 在网址包含 `banzhu` 的兼容章节页上，窗口宽度达到 768 像素时，正文默认占可用宽度的 45%，左右居中。可在油猴菜单中调整阅读宽度、段内行距和换行方式。
 
+已加入 `03banzhu.com`、`03banzhu.cc`、`04banzhu.com`、`05banzhu.com`、`06banzhu.com`、`07banzhu.com`、`diyibanzhu.me` 及其子域名。新域名包含 `banzhu` 且使用相同章节模板时，也能自动启用。
+
+目录中的通用版匹配完整网址。[Greasy Fork 版](./greasyfork/05banzhu-wide.user.js) 仅匹配域名中包含 `banzhu` 的网站。两个版本共用脚本名称和命名空间，选择一个安装即可。详见[阅读设置与适用范围](./greasyfork/05banzhu-wide.md)。
+
 | 按键 | 功能 |
 | --- | --- |
 | `←` 或小键盘 `4` | 返回上一页。在本章第一页时，跳到上一章的最后一页。 |

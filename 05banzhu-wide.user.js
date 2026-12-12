@@ -1,9 +1,18 @@
 // ==UserScript==
 // @name         第一版主网 · 电脑宽屏阅读
 // @namespace    local.05banzhu.reader
-// @version      1.6.3
-// @description  正文居中，自动修复固定字数断行，左右方向键或小键盘 4 / 6 逐页跨章阅读。
+// @version      1.6.5
+// @description  居中显示第一版主网的小说正文，自动合并固定字数断行，支持自定义阅读宽度、行距和左右方向键跨章翻页。
+// @author       XieLi1998
+// @homepageURL  https://github.com/XieLi1998/userscripts
+// @supportURL   https://github.com/XieLi1998/userscripts/issues
+// @match        *://*.03banzhu.com/*
+// @match        *://*.03banzhu.cc/*
+// @match        *://*.04banzhu.com/*
 // @match        *://*.05banzhu.com/*
+// @match        *://*.06banzhu.com/*
+// @match        *://*.07banzhu.com/*
+// @match        *://*.diyibanzhu.me/*
 // @include      /^https?:\/\/.*[bB][aA][nN][zZ][hH][uU].*$/
 // @run-at       document-end
 // @noframes
@@ -16,7 +25,8 @@
 (() => {
     'use strict';
 
-    if (!/banzhu/i.test(location.href)) return;
+    // 新域名也要有兼容的章节结构才启用排版和快捷键。
+    if (!/banzhu/i.test(location.href) || !document.querySelector('body.chapter #ChapterView')) return;
 
     const centeredWidths = ['40%', '45%', '50%', '55%', '60%', '65%', '70%'];
     const widths = [...centeredWidths, '80%', '85%', '90%', '96%', '940px', '1020px', '1100px'];
@@ -264,7 +274,7 @@
         const reader = document.querySelector('body.chapter #ChapterView #nr1');
         centerChapter();
         const rect = reader?.getBoundingClientRect();
-        showNotice('宽屏阅读 1.6.3 · ' + (!reader ? '未找到正文' :
+        showNotice('宽屏阅读 1.6.5 · ' + (!reader ? '未找到正文' :
             !desktop.matches ? '窗口不足 768px' :
             `正文 ${Math.round(rect.width)}px · 左 ${Math.round(rect.left)}px · 右 ${Math.round(document.documentElement.clientWidth - rect.right)}px`));
     }
