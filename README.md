@@ -7,7 +7,7 @@
 | 脚本 | 功能 | 安装 |
 | --- | --- | --- |
 | [B 站宽屏与倍速快捷键](./bilibili-player-hotkeys.user.js) | 在 B 站视频页和番剧播放页切换宽屏、居中播放器并调节倍速。 | [安装脚本](https://raw.githubusercontent.com/XieLi1998/userscripts/main/bilibili-player-hotkeys.user.js) |
-| [第一版主网 · 电脑宽屏阅读](./05banzhu-wide.user.js) | 居中显示小说正文，自动修复固定字数断行，支持左右方向键跨章翻页。 | [安装脚本](https://raw.githubusercontent.com/XieLi1998/userscripts/main/05banzhu-wide.user.js) |
+| [第一版主网 · 电脑宽屏阅读](./diyibanzhu-reader.user.js) | 居中显示小说正文，自动修复固定字数断行，支持左右方向键跨章翻页。 | [安装脚本](https://raw.githubusercontent.com/XieLi1998/userscripts/main/diyibanzhu-reader.user.js) |
 
 ## 安装
 
@@ -32,7 +32,7 @@
 
 已加入 `03banzhu.com`、`03banzhu.cc`、`04banzhu.com`、`05banzhu.com`、`06banzhu.com`、`07banzhu.com`、`diyibanzhu.me` 及其子域名。新域名包含 `banzhu` 且使用相同章节模板时，也能自动启用。
 
-目录中的通用版匹配完整网址。[Greasy Fork 版](./greasyfork/05banzhu-wide.user.js) 仅匹配域名中包含 `banzhu` 的网站。两个版本共用脚本名称和命名空间，选择一个安装即可。详见[阅读设置与适用范围](./greasyfork/05banzhu-wide.md)。
+目录中的通用版匹配完整网址。[Greasy Fork 版](./greasyfork/diyibanzhu-reader.user.js) 仅匹配域名中包含 `banzhu` 的网站。两个版本共用脚本名称和命名空间，选择一个安装即可。详见[阅读设置与适用范围](./greasyfork/diyibanzhu-reader.md)。
 
 | 按键 | 功能 |
 | --- | --- |
