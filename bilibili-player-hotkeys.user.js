@@ -1,8 +1,11 @@
 // ==UserScript==
 // @name         B站宽屏居中与倍速快捷键
 // @namespace    local.bilibili-player-hotkeys
-// @version      1.1.3
+// @version      1.1.4
 // @description  T 切换宽屏并居中，逗号和句号调节视频倍速。
+// @author       XieLi1998
+// @homepageURL  https://github.com/XieLi1998/userscripts
+// @supportURL   https://github.com/XieLi1998/userscripts/issues
 // @match        https://www.bilibili.com/*
 // @run-at       document-start
 // @grant        none
